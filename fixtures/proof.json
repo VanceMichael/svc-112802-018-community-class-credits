@@ -1,0 +1,33 @@
+[
+  {
+    "id": "PF-1",
+    "lesson": "CL-7",
+    "person": "ST-7",
+    "actors": [
+      "ST-7",
+      "VO-10"
+    ],
+    "substitution": "ink-a-makeup-7"
+  },
+  {
+    "id": "PF-2",
+    "lesson": "CL-8",
+    "person": "ST-8",
+    "actors": [
+      "ST-8",
+      "VO-11"
+    ],
+    "substitution": null
+  },
+  {
+    "id": "PF-3",
+    "lesson": "CL-7",
+    "person": "ST-7",
+    "actors": [
+      "ST-7",
+      "VO-11"
+    ],
+    "substitution": "sampler-only",
+    "revises": "PF-1"
+  }
+]

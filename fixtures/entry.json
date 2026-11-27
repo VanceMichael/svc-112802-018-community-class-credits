@@ -1,0 +1,20 @@
+[
+  {
+    "id": "EN-9",
+    "person": "ST-7",
+    "lesson": "CL-6",
+    "role": "在班"
+  },
+  {
+    "id": "EN-10",
+    "person": "ST-7",
+    "lesson": "CL-7",
+    "role": "补课"
+  },
+  {
+    "id": "EN-12",
+    "person": "ST-8",
+    "lesson": "CL-8",
+    "role": "旁听"
+  }
+]

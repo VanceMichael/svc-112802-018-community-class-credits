@@ -1,0 +1,28 @@
+[
+  {
+    "id": "CL-6",
+    "track": "ink-a",
+    "required": [
+      "CL-5"
+    ],
+    "mode": "常规",
+    "capacity": 5
+  },
+  {
+    "id": "CL-7",
+    "track": "ink-a",
+    "required": [],
+    "mode": "补课",
+    "capacity": 3,
+    "canReplace": [
+      "CL-5"
+    ]
+  },
+  {
+    "id": "CL-8",
+    "track": "sampler",
+    "required": [],
+    "mode": "体验",
+    "capacity": 4
+  }
+]
