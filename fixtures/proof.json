@@ -7,7 +7,8 @@
       "ST-7",
       "VO-10"
     ],
-    "substitution": "ink-a-makeup-7"
+    "substitution": "ink-a-makeup-7",
+    "recordedAt": "2026-12-05T11:10:00+08:00"
   },
   {
     "id": "PF-2",
@@ -28,6 +29,7 @@
       "VO-11"
     ],
     "substitution": "sampler-only",
-    "revises": "PF-1"
+    "revises": "PF-1",
+    "recordedAt": "2026-12-05T12:15:00+08:00"
   }
 ]

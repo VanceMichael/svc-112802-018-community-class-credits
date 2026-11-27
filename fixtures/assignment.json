@@ -1,0 +1,36 @@
+[
+  {
+    "id": "AS-7",
+    "lesson": "CL-7",
+    "teacher": "VO-10",
+    "source": "社区东",
+    "status": "接班",
+    "reportedAt": "2026-12-04T17:00:00+08:00"
+  },
+  {
+    "id": "AS-8",
+    "lesson": "CL-7",
+    "teacher": "VO-10",
+    "source": "社区东",
+    "status": "临时离开",
+    "reportedAt": "2026-12-05T10:36:00+08:00"
+  },
+  {
+    "id": "AS-9",
+    "lesson": "CL-7",
+    "teacher": "VO-11",
+    "source": "社区西",
+    "status": "授课确认",
+    "fromAt": "2026-12-05T10:40:00+08:00",
+    "toAt": "2026-12-05T11:00:00+08:00"
+  },
+  {
+    "id": "AS-10",
+    "lesson": "CL-7",
+    "teacher": "VO-11",
+    "source": "社区东",
+    "status": "授课确认",
+    "fromAt": "2026-12-05T10:40:00+08:00",
+    "toAt": "2026-12-05T11:00:00+08:00"
+  }
+]

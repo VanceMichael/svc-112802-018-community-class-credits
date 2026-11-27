@@ -9,4 +9,6 @@
 | `lesson.json` | track 是课程序列，required 是本节开始前需要已经完成的节次，mode 为常规、补课或体验 |
 | `volunteer.json` | classes 是可带课程，promisedIntervals 是志愿者确认有空的区间 |
 | `entry.json` | person 是跨社区稳定代号，role 为在班、补课或旁听 |
-| `proof.json` | actors 给出已分别确认的签到人和授课人，substitution 绑定获准更换的老师或教学内容 |
+| `proof.json` | actors 给出已分别确认的签到人和授课人，substitution 绑定获准更换的老师或教学内容。recordedAt 表示收到签认或更正的时刻。 |
+| `assignment.json` | lesson 与 teacher 分别引用节次和讲师，fromAt、toAt 为社区确认的实际授课区间。 |
+| `credit.json` | assignment 是抵课申请所用的带课凭据，lesson 是申请抵到的节次。 |
