@@ -6,7 +6,9 @@
       "CL-5"
     ],
     "mode": "常规",
-    "capacity": 5
+    "capacity": 5,
+    "startsAt": "2026-12-05T11:30:00+08:00",
+    "endsAt": "2026-12-05T12:30:00+08:00"
   },
   {
     "id": "CL-7",
@@ -16,13 +18,17 @@
     "capacity": 3,
     "canReplace": [
       "CL-5"
-    ]
+    ],
+    "startsAt": "2026-12-05T10:00:00+08:00",
+    "endsAt": "2026-12-05T11:00:00+08:00"
   },
   {
     "id": "CL-8",
     "track": "sampler",
     "required": [],
     "mode": "体验",
-    "capacity": 4
+    "capacity": 4,
+    "startsAt": "2026-12-05T10:00:00+08:00",
+    "endsAt": "2026-12-05T11:00:00+08:00"
   }
 ]
